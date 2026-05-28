@@ -1,4 +1,4 @@
-# pvpBash
+# bashpit
 
 A one-file terminal chat app where the source code is the chat log.
 
